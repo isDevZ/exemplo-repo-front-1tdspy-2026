@@ -1,0 +1,20 @@
+.container{
+    width:100%
+    heigth:100% 
+    
+    display: flex;
+    flex-direction: row;
+    flex-warp: warp;
+    justify-content: center;
+}
+
+.item{
+    width: 150px;
+    heigth: 70px
+    background-color: #1219d8;
+    color: #fff;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
